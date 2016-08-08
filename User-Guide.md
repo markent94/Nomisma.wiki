@@ -1,4 +1,4 @@
-In order to run the project, simply compile and run the code provided in the repository. The main method is found under nomisma.java. On runtime, a username and password screen is displayed for the user to enter their credentials. For this project, we have set up a test account for users to go on to test program functionality.
+In order to run the project, simply compile and run the code provided in the repository. Before running, include the mysql-java-connector jar file in the project library. The main method is found under nomisma.java. On runtime, a username and password screen is displayed for the user to enter their credentials. For this project, we have set up a test account for users to go on to test program functionality.
 
 Username: test
 Password: testpw
